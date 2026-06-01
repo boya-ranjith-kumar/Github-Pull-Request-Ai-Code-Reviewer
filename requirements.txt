@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-anthropic
+langchain-core
+langchain-community
+langchain-huggingface
+requests
+python-dotenv
+httpx
+# venv\Scripts\activate
+# python -m venv venv
+# pip install -r requirements.txt
+# pip install langchain langchain-community langchain-core
+# pip install langchain-huggingface
